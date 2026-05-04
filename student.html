@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Test paneli — Yurak kasalliklarini tashxislash bo‘yicha zamonaviy algoritm</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="header">
+  <div class="container navbar">
+    <a class="brand" href="index.html">Kardio<span>Algoritm</span></a>
+    <button class="menu-btn" id="menuBtn" aria-label="Menyu">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Bosh sahifa</a></li>
+      <li><a href="student.html">Test paneli</a></li>
+    </ul>
+  </div>
+</header>
+<main class="container panel-shell">
+  <aside class="sidebar">
+    <h2>Test paneli</h2>
+    <a class="side-link active" href="#methodTests">1. Diagnostik testlar</a>
+    <a class="side-link" href="#diseaseTests">2. YIK va gipertoniya</a>
+    <a class="side-link" href="#caseTests">3. Klinik vaziyatli testlar</a>
+    <a class="side-link" href="#rubric">4. Baholash mezoni</a>
+    <a class="side-link" href="#result">5. Natija</a>
+  </aside>
+  <section class="main-panel">
+    <div class="panel-block compact-controls">
+      <h2>Testlarni boshqarish</h2>
+      <p class="mini">Savollarni yangilash uchun tugmadan foydalaning. Natijalar brauzerning lokal xotirasida saqlanadi.</p>
+      <div class="actions">
+        <button class="btn ghost" id="refreshTasksBtn" type="button">Testlarni yangilash</button>
+      </div>
+      <div id="taskRefreshMsg"></div>
+    </div>
+
+    <form id="studentForm">
+      <div class="panel-block" id="methodTests">
+        <h2>Diagnostik testlar</h2>
+        <p class="mini">Mazkur bo‘lim EKG, qon tahlillari va stress-test bo‘yicha test savollarini o‘z ichiga oladi.</p>
+        <div id="methodTestList"></div>
+      </div>
+
+      <div class="panel-block" id="diseaseTests">
+        <h2>Yurak ishemik kasalliklari va gipertoniya bo‘yicha testlar</h2>
+        <p class="mini">Mazkur blok klinik diagnostika, xavf omillari, differensial yondashuv va profilaktik qarorlarni test orqali baholaydi.</p>
+        <div id="diseaseTestList"></div>
+      </div>
+
+      <div class="panel-block" id="caseTests">
+        <h2>Klinik vaziyatli testlar</h2>
+        <p class="mini">Qisqa klinik vaziyatlar asosida tashxis usulini tanlash va natijani talqin qilish ko‘nikmasi baholanadi.</p>
+        <div id="caseTestList"></div>
+      </div>
+
+      <div class="panel-block"><h2>Qisqa kasbiy refleksiya</h2><div class="field"><label for="reflection">Qaysi diagnostik blok siz uchun qiyinroq bo‘ldi?</label><textarea id="reflection" placeholder="Masalan: EKG va stress-test natijalarini o‘zaro bog‘lash..."></textarea></div></div>
+
+      <div class="panel-block" id="rubric">
+        <h2>Baholash mezoni</h2>
+        <div class="table-wrap"><table><thead><tr><th>Daraja</th><th>Foiz</th><th>Pedagogik talqin</th></tr></thead><tbody id="rubricRows"></tbody></table></div>
+      </div>
+
+      <div class="panel-block" id="result">
+        <h2>Natija va eksport</h2>
+        <div class="actions">
+          <button class="btn" type="submit">Natijani hisoblash</button>
+          <button class="btn ghost" type="button" id="resetStudentBtn">Javoblarni tozalash</button>
+          <button class="btn secondary" type="button" id="exportStudentWordBtn" disabled>Wordga eksport</button>
+          <button class="btn secondary" type="button" id="exportStudentExcelBtn" disabled>Excelga eksport</button>
+        </div>
+        <div id="studentResult"></div>
+      </div>
+    </form>
+  </section>
+</main>
+<footer class="footer"><div class="container">© 2026 Yurak kasalliklarini tashxislash bo‘yicha zamonaviy algoritm. Muallif: Kasimova Nixola</div></footer>
+<script src="content.js"></script><script src="export.js"></script><script src="common.js"></script><script src="student.js"></script>
+</body>
+</html>
